@@ -1,0 +1,170 @@
+{
+  "miller_planes": [
+    "100",
+    "110",
+    "111"
+  ],
+  "note": "Synthetic, fictionalised teaching dataset for CrystalCell #04014. Lattice constants are textbook experimental values; all other fields are derived in CellGenerator.ts. No personal or proprietary data.",
+  "supercell_range": [
+    1,
+    2,
+    3
+  ],
+  "systems": [
+    {
+      "a_angstrom": 5.64,
+      "basis": [
+        {
+          "element": "Cl",
+          "frac": [
+            0,
+            0,
+            0
+          ],
+          "role": "anion"
+        },
+        {
+          "element": "Cl",
+          "frac": [
+            0,
+            0.5,
+            0.5
+          ],
+          "role": "anion"
+        },
+        {
+          "element": "Cl",
+          "frac": [
+            0.5,
+            0,
+            0.5
+          ],
+          "role": "anion"
+        },
+        {
+          "element": "Cl",
+          "frac": [
+            0.5,
+            0.5,
+            0
+          ],
+          "role": "anion"
+        },
+        {
+          "element": "Na",
+          "frac": [
+            0.5,
+            0,
+            0
+          ],
+          "role": "cation"
+        },
+        {
+          "element": "Na",
+          "frac": [
+            0,
+            0.5,
+            0
+          ],
+          "role": "cation"
+        },
+        {
+          "element": "Na",
+          "frac": [
+            0,
+            0,
+            0.5
+          ],
+          "role": "cation"
+        },
+        {
+          "element": "Na",
+          "frac": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "role": "cation"
+        }
+      ],
+      "cation_coordination": 6,
+      "coordination_geometry": "octahedral",
+      "crystal_system": "cubic",
+      "id": "cubic-nacl",
+      "name_en": "Sodium chloride (rock salt)",
+      "name_zh": "氯化钠（岩盐）",
+      "packing_density_formula": "APF = 4*(4/3*pi*(rNa^3+rCl^3)) / a^3",
+      "planar_density_per_angstrom2": {
+        "100": "4/a^2",
+        "110": "2*sqrt(2)/a^2",
+        "111": "4/(sqrt(3)*a^2)"
+      },
+      "radii_angstrom": {
+        "Cl": 1.81,
+        "Na": 1.02
+      },
+      "space_group": "Fm-3m (225)"
+    },
+    {
+      "a_angstrom": 3.82,
+      "basis": [
+        {
+          "element": "Zn",
+          "frac": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0
+          ],
+          "role": "cation"
+        },
+        {
+          "element": "Zn",
+          "frac": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.5
+          ],
+          "role": "cation"
+        },
+        {
+          "element": "S",
+          "frac": [
+            0.3333333333333333,
+            0.6666666666666666,
+            0.375
+          ],
+          "role": "anion"
+        },
+        {
+          "element": "S",
+          "frac": [
+            0.6666666666666666,
+            0.3333333333333333,
+            0.875
+          ],
+          "role": "anion"
+        }
+      ],
+      "c_angstrom": 6.26,
+      "cation_coordination": 4,
+      "coordination_geometry": "tetrahedral",
+      "crystal_system": "hexagonal",
+      "id": "hex-wurtzite",
+      "name_en": "Zinc sulfide (wurtzite)",
+      "name_zh": "硫化锌（纤锌矿）",
+      "packing_density_formula": "APF = 2*(4/3*pi*(rZn^3+rS^3)) / ((sqrt(3)/2)*a^2*c)  [covalent radii]",
+      "planar_density_per_angstrom2": {
+        "100": "2/(a*c)",
+        "110": "4/(sqrt(3)*a*c)",
+        "111": "d111/Vcell, 1/d111^2 = 4/a^2 + 1/c^2, Vcell = (sqrt(3)/2)*a^2*c"
+      },
+      "radii_angstrom": {
+        "S": 1.05,
+        "Zn": 1.22
+      },
+      "space_group": "P63mc (186)",
+      "u_parameter": 0.375
+    }
+  ],
+  "tolerance": 0.001
+}

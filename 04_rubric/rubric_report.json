@@ -1,0 +1,251 @@
+{
+  "target": "CrystalCell-04014.html",
+  "mode": "strict",
+  "passed": 48,
+  "total": 48,
+  "externalRequests": [],
+  "consoleErrors": [],
+  "results": [
+    {
+      "name": "AC0 boots cubic NaCl 2x2x2 (default)",
+      "ok": true,
+      "detail": "{\"testid\":\"app\",\"system\":\"cubic-nacl\",\"supercell\":\"2\",\"plane\":\"111\",\"planeOffset\":\"2.000000\",\"sectionCount\":\"12\",\"planarDensity\":\"0.072601\",\"packing\":\"0.652901\",\"coordination\":\"6\",\"instanceCount\":\"64\",\"basisCount\":\"8\",\"atomCount\":\"64\",\"bondCount\":\"192\",\"polyhedron\":\"on\",\"cell\":\"on\",\"representation\":\"ballstick\",\"lang\":\"zh\",\"rotating\":\"true\",\"angle\":\"1.0280\",\"selected\":\"none\",\"neighbors\":\"0\"}"
+    },
+    {
+      "name": "AC0 canvas non-blank 3D",
+      "ok": true,
+      "detail": "{\"mean\":102,\"sd\":171,\"rgb\":[35,37,30]}"
+    },
+    {
+      "name": "AC0 1440x900 no horizontal overflow",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "AC4 coordination = 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "AC4 packing density analytic (<0.001)",
+      "ok": true,
+      "detail": "0.652901 vs 0.652901"
+    },
+    {
+      "name": "AC3 (111) planar density analytic (<0.001)",
+      "ok": true,
+      "detail": "0.072601 vs 0.072601"
+    },
+    {
+      "name": "AC3 (111) offset = 2 = n (through axis intercepts)",
+      "ok": true,
+      "detail": "2.000000"
+    },
+    {
+      "name": "AC3 (111) section atoms = 12 in 2x2x2",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "AC2 default instance count = basis*2^3 = 64",
+      "ok": true,
+      "detail": "64"
+    },
+    {
+      "name": "AC5 auto-rotate advances",
+      "ok": true,
+      "detail": "1.9205 -> 2.0105"
+    },
+    {
+      "name": "AC5 pause freezes angle",
+      "ok": true,
+      "detail": "2.123 -> 2.123"
+    },
+    {
+      "name": "AC4 probe Na+ with 6 neighbours",
+      "ok": true,
+      "detail": "Na/6"
+    },
+    {
+      "name": "AC4 probe info bond 2.82 Å",
+      "ok": true,
+      "detail": "钠离子 Na⁺ · 配位数 6 · 键长 Na–Cl 2.82 Å · 配位几何 八面体 (6 个邻居已高亮)"
+    },
+    {
+      "name": "AC2 1x1x1 instances = 8*1^3 = 8",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "AC2 supercell keeps selection",
+      "ok": true,
+      "detail": "Na"
+    },
+    {
+      "name": "AC3 (111) offset scales to 1",
+      "ok": true,
+      "detail": "1.000000"
+    },
+    {
+      "name": "AC2 3x3x3 instances = 8*3^3 = 216",
+      "ok": true,
+      "detail": "216"
+    },
+    {
+      "name": "AC3 (100) planar density analytic",
+      "ok": true,
+      "detail": "0.125748 vs 0.125748"
+    },
+    {
+      "name": "AC3 (100) section atoms > 0",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "AC3 (110) planar density analytic",
+      "ok": true,
+      "detail": "0.088917 vs 0.088917"
+    },
+    {
+      "name": "AC3 (110) section atoms > 0",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "AC3 (111) planar density analytic",
+      "ok": true,
+      "detail": "0.072601 vs 0.072601"
+    },
+    {
+      "name": "AC3 (111) section atoms > 0",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "AC4 polyhedron toggle state",
+      "ok": true,
+      "detail": "off"
+    },
+    {
+      "name": "AC4 polyhedron toggle changes pixels",
+      "ok": true,
+      "detail": "{\"sigPolyOn\":{\"mean\":85,\"sd\":160,\"rgb\":[34,31,20]},\"sigPolyOff\":{\"mean\":85,\"sd\":163,\"rgb\":[35,31,19]}}"
+    },
+    {
+      "name": "AC2 cell frame toggle",
+      "ok": true,
+      "detail": "off"
+    },
+    {
+      "name": "AC5 space-filling preserves system/selection/plane",
+      "ok": true,
+      "detail": "{\"r\":\"spacefill\",\"s\":\"Na\",\"p\":\"111\"}"
+    },
+    {
+      "name": "AC1 hexagonal system state",
+      "ok": true,
+      "detail": "hex-wurtzite"
+    },
+    {
+      "name": "AC1 hex looks different from cubic",
+      "ok": true,
+      "detail": "{\"sigCubic\":{\"mean\":85,\"sd\":160,\"rgb\":[34,31,20]},\"sigHex\":{\"mean\":72,\"sd\":153,\"rgb\":[30,26,16]}}"
+    },
+    {
+      "name": "AC4 hex coordination = 4",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "AC4 hex packing analytic (<0.001)",
+      "ok": true,
+      "detail": "0.314884 vs 0.314884"
+    },
+    {
+      "name": "AC2 hex instances = 4*1^3",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "AC4 probe Zn2+ with 4 neighbours / 2.34 Å",
+      "ok": true,
+      "detail": "Zn/4 锌离子 Zn²⁺ · 配位数 4 · 键长 Zn–S 2.34 Å · 配位几何 四面体 (4 个邻居已高亮)"
+    },
+    {
+      "name": "AC3 hex (100) planar density analytic",
+      "ok": true,
+      "detail": "0.083636 vs 0.083636"
+    },
+    {
+      "name": "AC3 hex (100) section atoms > 0",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "AC3 hex (110) planar density analytic",
+      "ok": true,
+      "detail": "0.096574 vs 0.096574"
+    },
+    {
+      "name": "AC3 hex (110) section atoms > 0",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "AC3 hex (111) planar density analytic",
+      "ok": true,
+      "detail": "0.023093 vs 0.023093"
+    },
+    {
+      "name": "AC3 hex (111) section atoms > 0",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "AC2 hex 2x2x2 instances = 4*8 = 32",
+      "ok": true,
+      "detail": "32"
+    },
+    {
+      "name": "AC5 EN renders English",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AC5 EN preserves system/supercell/selection",
+      "ok": true,
+      "detail": "hex-wurtzite/2/Zn -> hex-wurtzite/2/Zn"
+    },
+    {
+      "name": "AC1 clicking canvas atom selects it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AC0 1280x720 no overflow / panel-stage overlap",
+      "ok": true,
+      "detail": "{\"ov\":0,\"overlap\":false,\"stageH\":588}"
+    },
+    {
+      "name": "AC5 mobile 390 no overflow, canvas present",
+      "ok": true,
+      "detail": "{\"overflow\":0,\"canvas\":true,\"system\":\"cubic-nacl\"}"
+    },
+    {
+      "name": "AC5 mobile system switch works",
+      "ok": true,
+      "detail": "hex-wurtzite"
+    },
+    {
+      "name": "OFFLINE zero external requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "console/pageerror = 0",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "generatedAt": "2026-12-29T18:54:04.358Z"
+}

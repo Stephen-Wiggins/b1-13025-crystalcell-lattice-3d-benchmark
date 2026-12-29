@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "scannedNonImageFiles": 30,
+  "duplicateGroups": [],
+  "inputs": [
+    {
+      "file": "02_inputs/crystals_synth_13025.json",
+      "sha256": "79d70eea33c62aed7474c53044cb26aa77fc2f16b522f8e29c159cb49ca9ff0b"
+    },
+    {
+      "file": "02_inputs/wireframe_13025.svg",
+      "sha256": "03126f9095083b430b787afcd75e13811bc41eb6e9ee5613cab295bbc138004f"
+    }
+  ],
+  "uniqueInputs": true,
+  "externalRefs": [],
+  "docs": [
+    {
+      "file": "LICENSE",
+      "present": true
+    },
+    {
+      "file": "PROVENANCE_AND_LICENSE.md",
+      "present": true
+    },
+    {
+      "file": "SETUP_ENV.md",
+      "present": true
+    },
+    {
+      "file": "README.md",
+      "present": true
+    }
+  ],
+  "aiUseClause": true,
+  "generatedAt": "2026-12-29T19:02:11.908Z"
+}

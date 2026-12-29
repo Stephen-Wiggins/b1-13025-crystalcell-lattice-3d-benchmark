@@ -1,0 +1,27 @@
+{
+  "name": "crystalcell-04014",
+  "version": "1.0.0",
+  "description": "CrystalCell Lattice 3D \u2014 cubic/hexagonal unit cells, Miller plane sections",
+  "scripts": {
+    "build": "cd 03_solution && tsc --noEmit && vite build && node inline.mjs",
+    "verify": "node 04_rubric/verify_rubric.mjs --shots",
+    "verify:baseline": "node 04_rubric/verify_rubric.mjs --target 04_rubric/baseline.html --expect-fail",
+    "provenance": "node 04_rubric/provenance_dedup_check.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
